@@ -11,6 +11,11 @@
 - Par exemple, pour `wind`, appliquer le symbole SVG [https://wiki.openstreetmap.org/w/images/0/03/2020_stBN_powergensource_wind.svg](https://wiki.openstreetmap.org/w/images/0/03/2020_stBN_powergensource_wind.svg)
 
 ## Lampadaires
+
+> Todo :
+>
+> Transparence
+
 Nous utilisons 4 quarts de cercle qui nous permettront de visualiser l'orientation de l'éclairage
 
 ### Orientation de l'éclairage
