@@ -47,3 +47,22 @@ La couleur est comprise dans la clé/valeur `light:colour`
 Dans le paramètre de couleur, on met juste l'expression :
 
 	hstore_to_json['light:colour']
+
+## Âge des poteaux électriques
+
+Pour avoir ceux qu'il y a moins d'une semaine :
+
+`round(`
+	`day(`
+		`age(`
+			`now(), `
+			`to_datetime(`
+				`replace(`
+					`replace(`
+						`hstore_to_json['osm_timestamp'], 'T', ' '),`
+`'Z', ''`
+				`)`
+			`)`
+		`)`
+	`)`
+`) <= 7`
