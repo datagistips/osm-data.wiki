@@ -1,7 +1,8 @@
 # Documentation des styles
 
 ## Production d'énergie
-- Se mettre en, mode cluster
+- Clic droit > Propriétés de la couche > Styles
+- Se mettre en mode cluster
 - Puis catégorisé
 - Choisir l'expression suivante pour la classification
 
