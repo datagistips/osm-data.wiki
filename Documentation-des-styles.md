@@ -41,7 +41,7 @@ Par exemple, pour le quart de cercle haut droit (de midi à 15h), soit des angle
 
 > On aurait pu améliorer le style en utilisant des huitièmes de cercle ou des générateurs de géométrie. 
 
-## Couleur de l'éclairage
+### Couleur de l'éclairage
 La couleur est comprise dans la clé/valeur `light:colour`
 
 Dans le paramètre de couleur, on met juste l'expression :
