@@ -49,6 +49,8 @@ Dans le paramètre de couleur, on met juste l'expression :
 	hstore_to_json['light:colour']
 
 ## Âge des poteaux électriques
+> Todo
+> Clusters
 
 Pour avoir ceux qu'il y a moins d'une semaine :
 
