@@ -52,17 +52,17 @@ Dans le paramètre de couleur, on met juste l'expression :
 
 Pour avoir ceux qu'il y a moins d'une semaine :
 
-`round(`
-	`day(`
-		`age(`
-			`now(), `
-			`to_datetime(`
-				`replace(`
-					`replace(`
-						`hstore_to_json['osm_timestamp'], 'T', ' '),`
-`'Z', ''`
-				`)`
-			`)`
-		`)`
-	`)`
-`) <= 7`
+	round(
+		day(
+			age(
+				now(), 
+				to_datetime(
+					replace(
+						replace(
+							hstore_to_json['osm_timestamp'], 'T', ' '),
+	'Z', ''
+					)
+				)
+			)
+		)
+	) <= 7
