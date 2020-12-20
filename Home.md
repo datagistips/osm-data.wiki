@@ -1,2 +1,2 @@
-- [Documentation des styles (lampadaire et production d'énergie)](Documentation-des-styles)
+- [Documentation des styles (lampadaire, production d'énergie et poteau électrique)](Documentation-des-styles)
 - [Afficher les valeurs des clés dans la table d'attributs](Afficher-les-valeurs-des-clés-dans-la-table-d'attributs)
