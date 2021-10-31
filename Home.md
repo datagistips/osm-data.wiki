@@ -1,2 +1,1 @@
-- [Documentation des styles (lampadaire, production d'énergie et poteau électrique)](Documentation-des-styles)
-- [Afficher les valeurs des clés dans la table d'attributs](Afficher-les-valeurs-des-clés-dans-la-table-d'attributs)
+[Wiki sur OSMData](https://github.com/data-osm/data-osm-style/wiki)
